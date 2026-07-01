@@ -15,6 +15,13 @@ Dla oświetlenia ogrodu, podjazdu, parkingu lub drogi wewnętrznej istotne są w
 - [słupy oświetleniowe](https://www.elektriko.pl/slupy-oswietleniowe/)
 - [fundamenty do słupów oświetleniowych](https://www.elektriko.pl/fundamenty-do-slupow-oswietleniowych/)
 
+
+## Akumulatory do lamp solarnych
+
+W zestawach solarnych akumulator decyduje o tym, jak długo oprawa będzie pracować po zmroku i jak zniesie kilka dni słabszego nasłonecznienia. Przy modernizacji warto porównać napięcie, pojemność, typ złącza, wymiary obudowy oraz kompatybilność ze sterownikiem lampy.
+
+Kategoria: [akumulatory i pakiety akumulatorów](https://www.elektriko.pl/akumulatory/)
+
 ## Latarnie 230V i oprawy zewnętrzne
 
 Jeżeli dostępne jest zasilanie sieciowe 230V, klasyczna oprawa zewnętrzna może zapewnić stabilne świecenie niezależnie od pogody. Warto zwrócić uwagę na klasę szczelności, barwę światła, strumień świetlny i sposób sterowania.
